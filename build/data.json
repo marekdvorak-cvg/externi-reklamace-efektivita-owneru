@@ -759,6 +759,11 @@
    "owner": "Pavel Tran Son",
    "day": "2026-11-27",
    "cnt": 2
+  },
+  {
+   "owner": "Marco Antonio Sinica",
+   "day": "2026-11-28",
+   "cnt": 1
   }
  ],
  "closed_daily": [
@@ -1491,6 +1496,11 @@
    "owner": "Pavel Tran Son",
    "day": "2026-11-27",
    "cnt": 3
+  },
+  {
+   "owner": "Marco Antonio Sinica",
+   "day": "2026-11-28",
+   "cnt": 1
   }
  ],
  "closed_stats": [
@@ -1503,10 +1513,10 @@
   },
   {
    "owner": "Marco Antonio Sinica",
-   "cnt": 191,
-   "avgDays": 10.743455497382199,
+   "cnt": 192,
+   "avgDays": 10.739583333333334,
    "maxDays": 99,
-   "cost": 55198.78
+   "cost": 55706.25
   },
   {
    "owner": "Kryštof Veber",
@@ -1523,7 +1533,7 @@
   },
   {
    "owner": "Marco Antonio Sinica",
-   "cnt": 180
+   "cnt": 181
   },
   {
    "owner": "Kryštof Veber",
@@ -1547,7 +1557,7 @@
  "backlog_30": [
   {
    "owner": "Pavel Tran Son",
-   "cnt": 7
+   "cnt": 8
   },
   {
    "owner": "Kryštof Veber",
@@ -1583,7 +1593,7 @@
   {
    "owner": "Marco Antonio Sinica",
    "status": "not-acknowledged",
-   "cnt": 121
+   "cnt": 122
   },
   {
    "owner": "Pavel Tran Son",
@@ -1608,7 +1618,7 @@
   {
    "owner": "Marco Antonio Sinica",
    "status": "repaired",
-   "cnt": 63
+   "cnt": 64
   },
   {
    "owner": "Kryštof Veber",
@@ -1663,8 +1673,8 @@
   {
    "owner": "Marco Antonio Sinica",
    "source": "carvago-error",
-   "cnt": 10,
-   "cost": 5230.9,
+   "cnt": 11,
+   "cost": 5738.37,
    "seller": null
   },
   {
@@ -1729,7 +1739,7 @@
   {
    "owner": "Marco Antonio Sinica",
    "ext": "none",
-   "cnt": 152
+   "cnt": 153
   },
   {
    "owner": "Pavel Tran Son",
@@ -1826,7 +1836,7 @@
   {
    "owner": "Marco Antonio Sinica",
    "type": "engine",
-   "cnt": 69
+   "cnt": 70
   },
   {
    "owner": "Pavel Tran Son",

@@ -836,8 +836,23 @@
    "cnt": 10
   },
   {
+   "owner": "Kryštof Veber",
+   "day": "2026-12-07",
+   "cnt": 2
+  },
+  {
    "owner": "Marco Antonio Sinica",
    "day": "2026-12-07",
+   "cnt": 6
+  },
+  {
+   "owner": "Pavel Tran Son",
+   "day": "2026-12-07",
+   "cnt": 7
+  },
+  {
+   "owner": "Marco Antonio Sinica",
+   "day": "2026-12-08",
    "cnt": 1
   }
  ],
@@ -1600,7 +1615,7 @@
   {
    "owner": "Pavel Tran Son",
    "day": "2026-12-01",
-   "cnt": 5
+   "cnt": 4
   },
   {
    "owner": "Marco Antonio Sinica",
@@ -1648,30 +1663,40 @@
    "cnt": 5
   },
   {
+   "owner": "Kryštof Veber",
+   "day": "2026-12-07",
+   "cnt": 2
+  },
+  {
    "owner": "Marco Antonio Sinica",
    "day": "2026-12-07",
-   "cnt": 7
+   "cnt": 16
+  },
+  {
+   "owner": "Pavel Tran Son",
+   "day": "2026-12-07",
+   "cnt": 5
   }
  ],
  "closed_stats": [
   {
    "owner": "Pavel Tran Son",
-   "cnt": 243,
-   "avgDays": 14.91769547325103,
+   "cnt": 247,
+   "avgDays": 14.959514170040485,
    "maxDays": 100,
-   "cost": 51986.69
+   "cost": 52205.3
   },
   {
    "owner": "Marco Antonio Sinica",
-   "cnt": 226,
-   "avgDays": 9.641592920353983,
+   "cnt": 235,
+   "avgDays": 9.493617021276595,
    "maxDays": 99,
-   "cost": 53572.6
+   "cost": 53571.63
   },
   {
    "owner": "Kryštof Veber",
-   "cnt": 86,
-   "avgDays": 23.348837209302324,
+   "cnt": 88,
+   "avgDays": 23.375,
    "maxDays": 73,
    "cost": 13878.37
   }
@@ -1679,29 +1704,29 @@
  "closed_30": [
   {
    "owner": "Pavel Tran Son",
-   "cnt": 218
+   "cnt": 222
   },
   {
    "owner": "Marco Antonio Sinica",
-   "cnt": 215
+   "cnt": 224
   },
   {
    "owner": "Kryštof Veber",
-   "cnt": 67
+   "cnt": 68
   }
  ],
  "backlog": [
   {
    "owner": "Pavel Tran Son",
-   "cnt": 43
+   "cnt": 47
   },
   {
    "owner": "Marco Antonio Sinica",
-   "cnt": 22
+   "cnt": 19
   },
   {
    "owner": "Kryštof Veber",
-   "cnt": 19
+   "cnt": 18
   }
  ],
  "backlog_30": [
@@ -1711,24 +1736,24 @@
   },
   {
    "owner": "Kryštof Veber",
-   "cnt": 4
+   "cnt": 3
   }
  ],
  "done_open": [
   {
    "owner": "Pavel Tran Son",
-   "cnt": 10
+   "cnt": 9
   },
   {
    "owner": "Kryštof Veber",
-   "cnt": 5
+   "cnt": 6
   }
  ],
  "resolution": [
   {
    "owner": "Kryštof Veber",
    "status": "financially-compensated",
-   "cnt": 29
+   "cnt": 30
   },
   {
    "owner": "Pavel Tran Son",
@@ -1743,7 +1768,7 @@
   {
    "owner": "Marco Antonio Sinica",
    "status": "not-acknowledged",
-   "cnt": 155
+   "cnt": 164
   },
   {
    "owner": "Pavel Tran Son",
@@ -1758,27 +1783,27 @@
   {
    "owner": "Marco Antonio Sinica",
    "status": "financially-compensated",
-   "cnt": 38
+   "cnt": 41
   },
   {
    "owner": "Pavel Tran Son",
    "status": "not-acknowledged",
-   "cnt": 114
+   "cnt": 116
   },
   {
    "owner": "Marco Antonio Sinica",
    "status": "repaired",
-   "cnt": 72
+   "cnt": 73
   },
   {
    "owner": "Kryštof Veber",
    "status": "not-acknowledged",
-   "cnt": 36
+   "cnt": 39
   },
   {
    "owner": "Pavel Tran Son",
    "status": "repaired",
-   "cnt": 54
+   "cnt": 56
   },
   {
    "owner": "Kryštof Veber",
@@ -1800,30 +1825,16 @@
    "seller": 9003.34
   },
   {
-   "owner": "Kryštof Veber",
-   "source": "vendor",
-   "cnt": 1,
-   "cost": 0,
-   "seller": 0
-  },
-  {
-   "owner": "Pavel Tran Son",
-   "source": "transport",
-   "cnt": 1,
-   "cost": 3997,
-   "seller": null
-  },
-  {
    "owner": "Marco Antonio Sinica",
    "source": "auditor-error",
    "cnt": 18,
-   "cost": 17799.95,
+   "cost": 17578.48,
    "seller": null
   },
   {
    "owner": "Marco Antonio Sinica",
    "source": "carvago-error",
-   "cnt": 16,
+   "cnt": 17,
    "cost": 8627.99,
    "seller": null
   },
@@ -1837,15 +1848,15 @@
   {
    "owner": "Kryštof Veber",
    "source": "not-a-problem",
-   "cnt": 75,
+   "cnt": 77,
    "cost": 10442.95,
    "seller": null
   },
   {
    "owner": "Marco Antonio Sinica",
    "source": "not-a-problem",
-   "cnt": 192,
-   "cost": 27144.66,
+   "cnt": 199,
+   "cost": 27242.92,
    "seller": null
   },
   {
@@ -1865,8 +1876,29 @@
   {
    "owner": "Pavel Tran Son",
    "source": "not-a-problem",
-   "cnt": 187,
-   "cost": 28465.44,
+   "cnt": 191,
+   "cost": 28684.05,
+   "seller": null
+  },
+  {
+   "owner": "Kryštof Veber",
+   "source": "vendor",
+   "cnt": 1,
+   "cost": 0,
+   "seller": 0
+  },
+  {
+   "owner": "Marco Antonio Sinica",
+   "source": "Preparation",
+   "cnt": 1,
+   "cost": 121.95,
+   "seller": null
+  },
+  {
+   "owner": "Pavel Tran Son",
+   "source": "transport",
+   "cnt": 1,
+   "cost": 3997,
    "seller": null
   }
  ],
@@ -1874,12 +1906,12 @@
   {
    "owner": "Kryštof Veber",
    "ext": "needed",
-   "cnt": 46
+   "cnt": 47
   },
   {
    "owner": "Kryštof Veber",
    "ext": "none",
-   "cnt": 40
+   "cnt": 41
   },
   {
    "owner": "Marco Antonio Sinica",
@@ -1889,24 +1921,24 @@
   {
    "owner": "Marco Antonio Sinica",
    "ext": "none",
-   "cnt": 185
+   "cnt": 194
   },
   {
    "owner": "Pavel Tran Son",
    "ext": "needed",
-   "cnt": 69
+   "cnt": 71
   },
   {
    "owner": "Pavel Tran Son",
    "ext": "none",
-   "cnt": 174
+   "cnt": 176
   }
  ],
  "cpc_types": [
   {
    "owner": "Kryštof Veber",
    "type": "engine",
-   "cnt": 38
+   "cnt": 40
   },
   {
    "owner": "Kryštof Veber",
@@ -1936,12 +1968,12 @@
   {
    "owner": "Marco Antonio Sinica",
    "type": "transmission-drivetrain",
-   "cnt": 18
+   "cnt": 20
   },
   {
    "owner": "Marco Antonio Sinica",
    "type": "electronics",
-   "cnt": 43
+   "cnt": 47
   },
   {
    "owner": "Kryštof Veber",
@@ -1956,12 +1988,12 @@
   {
    "owner": "Pavel Tran Son",
    "type": "electronics",
-   "cnt": 50
+   "cnt": 51
   },
   {
    "owner": "Kryštof Veber",
    "type": "exterior-cosmetics",
-   "cnt": 18
+   "cnt": 19
   },
   {
    "owner": "Marco Antonio Sinica",
@@ -1971,17 +2003,17 @@
   {
    "owner": "Pavel Tran Son",
    "type": "engine",
-   "cnt": 43
+   "cnt": 44
   },
   {
    "owner": "Marco Antonio Sinica",
    "type": "other",
-   "cnt": 33
+   "cnt": 34
   },
   {
    "owner": "Pavel Tran Son",
    "type": "other",
-   "cnt": 68
+   "cnt": 69
   },
   {
    "owner": "Marco Antonio Sinica",
@@ -1991,12 +2023,12 @@
   {
    "owner": "Pavel Tran Son",
    "type": "interior",
-   "cnt": 12
+   "cnt": 13
   },
   {
    "owner": "Pavel Tran Son",
    "type": "exterior-cosmetics",
-   "cnt": 36
+   "cnt": 37
   },
   {
    "owner": "Marco Antonio Sinica",
@@ -2016,17 +2048,17 @@
   {
    "owner": "Pavel Tran Son",
    "type": "chassis",
-   "cnt": 17
+   "cnt": 18
   },
   {
    "owner": "Kryštof Veber",
    "type": "electronics",
-   "cnt": 12
+   "cnt": 13
   },
   {
    "owner": "Pavel Tran Son",
    "type": "compensable",
-   "cnt": 41
+   "cnt": 42
   },
   {
    "owner": "Kryštof Veber",

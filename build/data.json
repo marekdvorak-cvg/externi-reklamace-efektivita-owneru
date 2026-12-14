@@ -899,6 +899,11 @@
    "owner": "Pavel Tran Son",
    "day": "2026-12-11",
    "cnt": 4
+  },
+  {
+   "owner": "Marco Antonio Sinica",
+   "day": "2026-12-14",
+   "cnt": 2
   }
  ],
  "closed_daily": [
@@ -1771,6 +1776,11 @@
    "owner": "Pavel Tran Son",
    "day": "2026-12-11",
    "cnt": 9
+  },
+  {
+   "owner": "Marco Antonio Sinica",
+   "day": "2026-12-14",
+   "cnt": 2
   }
  ],
  "closed_stats": [
@@ -1783,10 +1793,10 @@
   },
   {
    "owner": "Marco Antonio Sinica",
-   "cnt": 249,
-   "avgDays": 9.220883534136545,
+   "cnt": 251,
+   "avgDays": 9.247011952191235,
    "maxDays": 99,
-   "cost": 54967.9
+   "cost": 55171.98
   },
   {
    "owner": "Kryštof Veber",
@@ -1803,7 +1813,7 @@
   },
   {
    "owner": "Marco Antonio Sinica",
-   "cnt": 238
+   "cnt": 240
   },
   {
    "owner": "Kryštof Veber",
@@ -1831,7 +1841,7 @@
   },
   {
    "owner": "Kryštof Veber",
-   "cnt": 3
+   "cnt": 4
   }
  ],
  "done_open": [
@@ -1863,7 +1873,7 @@
   {
    "owner": "Marco Antonio Sinica",
    "status": "not-acknowledged",
-   "cnt": 172
+   "cnt": 173
   },
   {
    "owner": "Pavel Tran Son",
@@ -1888,7 +1898,7 @@
   {
    "owner": "Marco Antonio Sinica",
    "status": "repaired",
-   "cnt": 77
+   "cnt": 78
   },
   {
    "owner": "Kryštof Veber",
@@ -1929,8 +1939,8 @@
   {
    "owner": "Marco Antonio Sinica",
    "source": "carvago-error",
-   "cnt": 20,
-   "cost": 9102.26,
+   "cnt": 21,
+   "cost": 9252.45,
    "seller": null
   },
   {
@@ -1950,8 +1960,8 @@
   {
    "owner": "Marco Antonio Sinica",
    "source": "not-a-problem",
-   "cnt": 210,
-   "cost": 28165.21,
+   "cnt": 211,
+   "cost": 28219.1,
    "seller": null
   },
   {
@@ -2011,12 +2021,12 @@
   {
    "owner": "Marco Antonio Sinica",
    "ext": "needed",
-   "cnt": 43
+   "cnt": 44
   },
   {
    "owner": "Marco Antonio Sinica",
    "ext": "none",
-   "cnt": 206
+   "cnt": 207
   },
   {
    "owner": "Pavel Tran Son",
@@ -2063,7 +2073,7 @@
   {
    "owner": "Marco Antonio Sinica",
    "type": "transmission-drivetrain",
-   "cnt": 21
+   "cnt": 22
   },
   {
    "owner": "Marco Antonio Sinica",
@@ -2138,7 +2148,7 @@
   {
    "owner": "Marco Antonio Sinica",
    "type": "chassis",
-   "cnt": 38
+   "cnt": 39
   },
   {
    "owner": "Pavel Tran Son",

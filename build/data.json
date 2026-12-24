@@ -1936,22 +1936,27 @@
    "owner": "Pavel Tran Son",
    "day": "2026-12-22",
    "cnt": 4
+  },
+  {
+   "owner": "Pavel Tran Son",
+   "day": "2026-12-23",
+   "cnt": 3
   }
  ],
  "closed_stats": [
   {
    "owner": "Pavel Tran Son",
-   "cnt": 284,
-   "avgDays": 15.161971830985916,
+   "cnt": 287,
+   "avgDays": 15.250871080139373,
    "maxDays": 100,
-   "cost": 57424.47
+   "cost": 57660.03
   },
   {
    "owner": "Marco Antonio Sinica",
    "cnt": 279,
    "avgDays": 8.519713261648745,
    "maxDays": 99,
-   "cost": 61467.69
+   "cost": 61522.64
   },
   {
    "owner": "Kryštof Veber",
@@ -1964,7 +1969,7 @@
  "closed_30": [
   {
    "owner": "Pavel Tran Son",
-   "cnt": 253
+   "cnt": 255
   },
   {
    "owner": "Marco Antonio Sinica",
@@ -1978,7 +1983,7 @@
  "backlog": [
   {
    "owner": "Pavel Tran Son",
-   "cnt": 36
+   "cnt": 34
   },
   {
    "owner": "Marco Antonio Sinica",
@@ -1992,17 +1997,21 @@
  "backlog_30": [
   {
    "owner": "Pavel Tran Son",
-   "cnt": 6
+   "cnt": 5
   },
   {
    "owner": "Marco Antonio Sinica",
    "cnt": 1
+  },
+  {
+   "owner": "Kryštof Veber",
+   "cnt": 2
   }
  ],
  "done_open": [
   {
    "owner": "Pavel Tran Son",
-   "cnt": 18
+   "cnt": 17
   },
   {
    "owner": "Kryštof Veber",
@@ -2018,7 +2027,7 @@
   {
    "owner": "Pavel Tran Son",
    "status": "closed-at-customers-request",
-   "cnt": 35
+   "cnt": 37
   },
   {
    "owner": "Marco Antonio Sinica",
@@ -2063,7 +2072,7 @@
   {
    "owner": "Pavel Tran Son",
    "status": "repaired",
-   "cnt": 67
+   "cnt": 68
   },
   {
    "owner": "Kryštof Veber",
@@ -2123,7 +2132,7 @@
    "owner": "Marco Antonio Sinica",
    "source": "not-a-problem",
    "cnt": 233,
-   "cost": 28777.31,
+   "cost": 28832.26,
    "seller": null
   },
   {
@@ -2150,8 +2159,8 @@
   {
    "owner": "Pavel Tran Son",
    "source": "not-a-problem",
-   "cnt": 223,
-   "cost": 33903.22,
+   "cnt": 226,
+   "cost": 34138.78,
    "seller": null
   },
   {
@@ -2200,7 +2209,7 @@
   {
    "owner": "Pavel Tran Son",
    "ext": "needed",
-   "cnt": 89
+   "cnt": 92
   },
   {
    "owner": "Pavel Tran Son",
